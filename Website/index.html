@@ -1,0 +1,2625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patna College of Higher Education (PCHE), Patna, Bihar — AICTE (New Delhi) Approved & AKU (Patna) Affiliated. Admissions Open for BCA & BBA with Bihar Student Credit Card Yojana and 100% Placement Assistance.">
+  <title>Patna College of Higher Education (PCHE) | Learn, Experience &amp; Execute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* ===== DESIGN TOKENS ===== */
+    :root {
+      --navy: #102b50;
+      --navy-dark: #0a1d38;
+      --navy-mid: #173e6d;
+      --gold: #d6a84b;
+      --gold-light: #f0cb7a;
+      --gold-pale: #fbf6ea;
+      --crimson: #b91c1c;
+      --crimson-dark: #991b1b;
+      --ink: #17263b;
+      --muted: #5a677a;
+      --cream: #faf8f3;
+      --white: #ffffff;
+      --line: #e6e0d4;
+      --radius: 10px;
+      --radius-sm: 6px;
+      --shadow: 0 14px 36px rgba(16, 43, 80, 0.11);
+      --shadow-sm: 0 6px 18px rgba(16, 43, 80, 0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+    /* ===== TOP BAR & CONTACT BAR ===== */
+    .topbar {
+      background: var(--navy-dark);
+      color: #e6edf7;
+      font-size: 12px;
+      border-bottom: 1px solid rgba(214, 168, 75, 0.25);
+    }
+    .topbar .container {
+      min-height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+    .approval-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      color: var(--gold-light);
+    }
+    .approval-pill .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: inline-block;
+    }
+    .top-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .top-links a {
+      color: #d6e1f0;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .top-links a:hover { color: var(--gold-light); }
+
+    .contactbar {
+      background: #f6f2e8;
+      border-bottom: 1px solid var(--line);
+      font-size: 12.5px;
+      color: #36475e;
+    }
+    .contactbar .container {
+      min-height: 38px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+    .contactbar a {
+      font-weight: 700;
+      color: var(--navy);
+      transition: color 0.2s;
+    }
+    .contactbar a:hover { color: var(--crimson); }
+    .contact-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    /* ===== STICKY HEADER ===== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 20px rgba(16, 43, 80, 0.08);
+      border-bottom: 2px solid var(--gold);
+    }
+    .navwrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 84px;
+      gap: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .brand-logo {
+      width: 64px;
+      height: 64px;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 17px;
+      line-height: 1.15;
+    }
+    .brand-text small {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      color: var(--crimson);
+      margin-top: 4px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    nav li { position: relative; }
+    nav > ul > li > a {
+      display: block;
+      padding: 11px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #243955;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s;
+    }
+    nav > ul > li > a:hover,
+    nav > ul > li:focus-within > a {
+      color: var(--crimson);
+      background: var(--gold-pale);
+    }
+    .dropdown {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 230px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      border-top: 3px solid var(--gold);
+      border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+      padding: 8px;
+      z-index: 20;
+    }
+    .dropdown a {
+      display: block;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      border-radius: 4px;
+    }
+    .dropdown a:hover {
+      background: var(--gold-pale);
+      color: var(--navy);
+    }
+    nav li:hover .dropdown,
+    nav li:focus-within .dropdown { display: block; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--navy-dark);
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 800;
+      border: 0;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(214, 168, 75, 0.35);
+    }
+    .btn-crimson {
+      background: var(--crimson);
+      color: var(--white);
+    }
+    .btn-crimson:hover {
+      background: var(--crimson-dark);
+      color: var(--white);
+      box-shadow: 0 6px 16px rgba(185, 28, 28, 0.35);
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      color: var(--white);
+      padding: 11px 19px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--navy);
+    }
+    .menu-toggle {
+      display: none;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 21px;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    /* ===== HERO SLIDER ===== */
+    .hero {
+      min-height: 600px;
+      position: relative;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--white);
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.7s ease;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+    }
+    .slide.active {
+      opacity: 1;
+      visibility: visible;
+      z-index: 1;
+    }
+    .slide::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(95deg, rgba(10, 29, 56, 0.94) 0%, rgba(16, 43, 80, 0.78) 54%, rgba(16, 43, 80, 0.38) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: min(1180px, 92%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 44px;
+      align-items: center;
+      padding: 72px 0 88px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(185, 28, 28, 0.9);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 99px;
+      margin-bottom: 18px;
+    }
+    .eyebrow.gold-pill {
+      background: rgba(214, 168, 75, 0.2);
+      border: 1px solid rgba(240, 203, 122, 0.7);
+      color: var(--gold-light);
+    }
+    .hero h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(34px, 4.6vw, 56px);
+      line-height: 1.1;
+      margin: 0 0 18px;
+    }
+    .hero p {
+      font-size: 16.5px;
+      color: #e4ecf6;
+      max-width: 620px;
+      margin: 0 0 26px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--ink);
+      padding: 26px;
+      border-radius: var(--radius);
+      border-top: 4px solid var(--gold);
+      box-shadow: var(--shadow);
+    }
+    .hero-card .tag {
+      font-size: 10.5px;
+      letter-spacing: 1.6px;
+      font-weight: 800;
+      color: var(--crimson);
+      text-transform: uppercase;
+    }
+    .hero-card h2 {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: 23px;
+      line-height: 1.25;
+      margin: 8px 0 10px;
+    }
+    .hero-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 14px;
+    }
+    .hero-card ul {
+      padding-left: 18px;
+      margin: 0 0 16px;
+      color: #38485e;
+      font-size: 13px;
+    }
+    .hero-card li { margin: 6px 0; }
+    .hero-card-link {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .hero-card-link:hover { color: var(--crimson); }
+
+    .slider-controls {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1180px, 92%);
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .slider-btn {
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      background: rgba(16, 43, 80, 0.75);
+      color: var(--white);
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      transition: all 0.2s;
+    }
+    .slider-btn:hover {
+      background: var(--gold);
+      color: var(--navy-dark);
+      border-color: var(--gold);
+    }
+    .dots {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .dots button {
+      width: 9px;
+      height: 9px;
+      border: 0;
+      background: rgba(255, 255, 255, 0.55);
+      border-radius: 50%;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .dots button.active {
+      width: 26px;
+      border-radius: 99px;
+      background: var(--gold);
+    }
+
+    /* ===== NOTICE TICKER ===== */
+    .notice-bar {
+      background: var(--gold-pale);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      min-height: 46px;
+      overflow: hidden;
+    }
+    .notice-label {
+      background: var(--crimson);
+      color: var(--white);
+      padding: 12px 18px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ticker {
+      flex: 1;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .ticker-track {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 32s linear infinite;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .ticker:hover .ticker-track { animation-play-state: paused; }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* ===== COMMON SECTIONS ===== */
+    section { padding: 80px 0; }
+    .section-kicker {
+      display: inline-block;
+      color: var(--crimson);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .section-title {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: var(--navy);
+      font-size: clamp(28px, 3.4vw, 40px);
+      line-height: 1.18;
+      margin: 10px 0 16px;
+    }
+    .section-lead {
+      color: var(--muted);
+      max-width: 740px;
+      margin: 0 0 32px;
+      font-size: 15.5px;
+    }
+
+    /* ===== ABOUT SECTION ===== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 50px;
+      align-items: center;
+    }
+    .about-photo {
+      min-height: 400px;
+      border-radius: var(--radius);
+      background: url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=85') center/cover no-repeat;
+      position: relative;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .photo-caption {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      background: rgba(255, 255, 255, 0.96);
+      padding: 15px 18px;
+      border-left: 4px solid var(--crimson);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-sm);
+    }
+    .photo-caption strong {
+      display: block;
+      color: var(--navy);
+      font-size: 15px;
+    }
+    .photo-caption span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .approval-badges {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 18px 0 22px;
+    }
+    .badge-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-pale);
+      border: 1px solid var(--gold);
+      color: var(--navy);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 22px 0 24px;
+    }
+    .pillar {
+      background: var(--cream);
+      padding: 16px;
+      border-radius: var(--radius-sm);
+      border-bottom: 3px solid var(--gold);
+    }
+    .pillar b {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: 17px;
+      display: block;
+    }
+    .pillar p {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 5px 0 0;
+    }
+
+    /* ===== STATS BAR ===== */
+    .stats {
+      background: var(--navy);
+      color: var(--white);
+      padding: 36px 0;
+      border-top: 3px solid var(--gold);
+      border-bottom: 3px solid var(--gold);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+    .stat strong {
+      display: block;
+      font-family: Georgia, serif;
+      color: var(--gold-light);
+      font-size: 32px;
+      line-height: 1.2;
+    }
+    .stat span {
+      font-size: 12.5px;
+      color: #dbe4ef;
+      font-weight: 500;
+    }
+
+    /* ===== CHAIRMAN'S MESSAGE SECTION ===== */
+    .chairman-section {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+    }
+    .chairman-msg-body {
+      padding: 34px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .chairman-msg-body p {
+      font-size: 14.5px;
+      color: #36475e;
+      margin: 0 0 14px;
+      line-height: 1.75;
+    }
+    .chairman-signature {
+      margin-top: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .chairman-signature strong {
+      display: block;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 19px;
+      color: var(--navy);
+    }
+    .chairman-signature span {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--crimson);
+      letter-spacing: 0.4px;
+    }
+    .motto-stamp {
+      background: var(--gold-pale);
+      border: 1px solid var(--gold);
+      color: var(--navy);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 99px;
+    }
+
+    /* ===== LEADERSHIP / PRINCIPAL-CUM-MD SECTION ===== */
+    .leadership {
+      background: linear-gradient(180deg, var(--cream) 0%, #ffffff 100%);
+    }
+    .exec-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+    }
+    .exec-portrait-col {
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-dark) 100%);
+      color: var(--white);
+      padding: 34px 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border-right: 4px solid var(--gold);
+    }
+    .portrait-frame {
+      width: 172px;
+      height: 172px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      margin-bottom: 14px;
+      position: relative;
+      overflow: hidden;
+    }
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      background: var(--white);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    .portrait-monogram {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #1d4a82, #0c2240);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+    }
+    .portrait-monogram.show { display: flex; }
+    .portrait-monogram .cap-icon { font-size: 24px; margin-bottom: 4px; }
+    .portrait-monogram .initials {
+      font-family: Georgia, serif;
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 2px;
+      line-height: 1;
+    }
+    .photo-upload-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 16px;
+      padding: 5px 12px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold-light);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px dashed rgba(240, 203, 122, 0.55);
+      border-radius: 99px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .photo-upload-btn:hover {
+      background: rgba(240, 203, 122, 0.2);
+      color: var(--white);
+    }
+    .exec-name {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      margin: 0 0 4px;
+      color: var(--white);
+    }
+    .exec-role {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 16px;
+    }
+    .exp-badge {
+      background: rgba(214, 168, 75, 0.16);
+      border: 1px solid var(--gold);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      width: 100%;
+      margin-bottom: 18px;
+    }
+    .exp-badge strong {
+      display: block;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      color: var(--gold-light);
+    }
+    .exp-badge span {
+      font-size: 11.5px;
+      color: #dbe6f4;
+    }
+    .exec-contact {
+      width: 100%;
+      text-align: left;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 14px;
+      font-size: 12px;
+      color: #d6e2f1;
+    }
+    .exec-contact div {
+      margin: 6px 0;
+      word-break: break-word;
+    }
+    .exec-contact a:hover { color: var(--gold-light); }
+
+    .exec-body {
+      padding: 32px 34px;
+    }
+    .exec-quote {
+      background: var(--gold-pale);
+      border-left: 4px solid var(--gold);
+      padding: 16px 20px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 0 0 22px;
+      font-size: 14.5px;
+      color: #2c3e55;
+      font-style: italic;
+    }
+    .expertise-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .pill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .skill-pill {
+      background: #f1f5fa;
+      border: 1px solid #d9e3f0;
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 99px;
+    }
+
+    /* Credential Tabs */
+    .cred-tabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 2px solid var(--line);
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .cred-tab-btn {
+      background: transparent;
+      border: 0;
+      border-bottom: 3px solid transparent;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      margin-bottom: -2px;
+      transition: all 0.2s;
+      border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    }
+    .cred-tab-btn:hover { color: var(--navy); background: var(--cream); }
+    .cred-tab-btn.active {
+      color: var(--navy);
+      border-bottom-color: var(--crimson);
+      background: var(--gold-pale);
+    }
+    .cred-panel { display: none; animation: fadeIn 0.25s ease; }
+    .cred-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .cred-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .cred-box {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+    }
+    .cred-box h4 {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: 16px;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+    }
+    .cred-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: #36475e;
+    }
+    .cred-list li { margin: 6px 0; }
+    .edu-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .edu-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--line);
+      font-size: 13px;
+    }
+    .edu-list li:last-child { border-bottom: 0; }
+    .edu-list strong { display: block; color: var(--navy); }
+    .edu-list span { color: var(--muted); font-size: 12px; }
+    .tech-row {
+      font-size: 12.5px;
+      margin: 6px 0;
+      color: #36475e;
+    }
+    .tech-row strong { color: var(--navy); }
+
+    /* Assistant Professor Academic Associations */
+    .assoc-banner {
+      background: #f4f7fb;
+      border: 1px solid #d9e3f0;
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+    .assoc-banner-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--crimson);
+      margin-bottom: 8px;
+    }
+    .assoc-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .assoc-chip {
+      background: var(--white);
+      border: 1px solid var(--gold);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 2px 6px rgba(16, 43, 80, 0.05);
+    }
+    .assoc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .assoc-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gold);
+      border-radius: var(--radius-sm);
+      padding: 12px 13px;
+    }
+    .assoc-role {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--crimson);
+      margin-bottom: 3px;
+    }
+    .assoc-inst {
+      display: block;
+      font-family: Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .assoc-group-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--navy);
+      margin: 14px 0 6px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed var(--line);
+    }
+    .assoc-group-title:first-of-type {
+      margin-top: 8px;
+    }
+
+    /* ===== PROGRAMMES & BSCC BANNER ===== */
+    .programs { background: var(--cream); }
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+    .program-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .program-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+    .program-image {
+      background-size: cover;
+      background-position: center;
+      min-height: 240px;
+    }
+    .program-body { padding: 24px; }
+    .program-code {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      color: var(--crimson);
+      text-transform: uppercase;
+    }
+    .program-body h3 {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: 22px;
+      margin: 6px 0 10px;
+    }
+    .program-body p {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+    .program-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .program-meta span {
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--gold-pale);
+      color: var(--navy);
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+    .text-link {
+      color: var(--crimson);
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+    .text-link:hover { text-decoration: underline; }
+
+    /* Bihar Student Credit Card Banner */
+    .bscc-banner {
+      background: linear-gradient(120deg, var(--crimson) 0%, #8b1414 55%, var(--navy) 100%);
+      color: var(--white);
+      border-radius: 12px;
+      padding: 32px 36px;
+      border: 2px solid var(--gold);
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .bscc-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy-dark);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 1.2px;
+      padding: 5px 12px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+    .bscc-banner h3 {
+      font-size: clamp(22px, 2.8vw, 30px);
+      margin: 0 0 6px;
+      line-height: 1.3;
+    }
+    .bscc-banner p {
+      margin: 0;
+      font-size: 14.5px;
+      color: #f8e9d2;
+    }
+
+    /* ===== CAREER OPPORTUNITIES ===== */
+    .careers {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+      color: var(--white);
+    }
+    .careers .section-kicker { color: var(--gold-light); }
+    .careers .section-title { color: var(--white); }
+    .careers .section-lead { color: #d0dce9; }
+    .careers-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .career-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(240, 203, 122, 0.28);
+      border-radius: var(--radius);
+      padding: 22px 16px;
+      text-align: center;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .career-card:hover {
+      transform: translateY(-4px);
+      background: rgba(255, 255, 255, 0.13);
+      border-color: var(--gold);
+    }
+    .career-icon {
+      font-size: 30px;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .career-card h3 {
+      font-size: 14.5px;
+      margin: 0;
+      color: var(--white);
+      line-height: 1.35;
+    }
+    .career-callout {
+      background: var(--crimson);
+      border: 2px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .career-callout-text strong {
+      display: block;
+      font-size: 18px;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .career-callout-text span {
+      font-size: 13.5px;
+      color: #fde8e8;
+    }
+    .placement-ribbon {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: var(--navy-dark);
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-weight: 900;
+      font-size: 13px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      white-space: nowrap;
+    }
+
+    /* ===== CAMPUS FACILITIES ===== */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .feature {
+      padding: 24px 20px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gold);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s;
+    }
+    .feature:hover { transform: translateY(-3px); }
+    .feature-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--gold-pale);
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+    .feature h3 {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: 17px;
+      margin: 0 0 6px;
+    }
+    .feature p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* ===== INTERACTIVE DOCUMENTS CHECKLIST ===== */
+    .documents-section { background: var(--cream); }
+    .doc-box {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .doc-counter {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy);
+      background: var(--gold-pale);
+      border: 1px solid var(--gold);
+      padding: 6px 14px;
+      border-radius: 99px;
+    }
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e9eef5;
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--crimson));
+      transition: width 0.3s ease;
+    }
+    .doc-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .doc-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: #fcfbf8;
+      cursor: pointer;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all 0.2s;
+      user-select: none;
+    }
+    .doc-item:hover { border-color: var(--gold); background: var(--gold-pale); }
+    .doc-item input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--navy);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .doc-item.checked {
+      background: #edf7f0;
+      border-color: #2f855a;
+      color: #1c4532;
+    }
+
+    /* ===== CAMPUS GALLERY ===== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .gallery-card {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      height: 230px;
+      box-shadow: var(--shadow-sm);
+      background: var(--navy);
+    }
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .gallery-card:hover img { transform: scale(1.06); }
+    .gallery-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 16px 14px;
+      background: linear-gradient(transparent, rgba(10, 29, 56, 0.92));
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    /* ===== ADMISSIONS & ENQUIRY FORM ===== */
+    .admission {
+      background: linear-gradient(110deg, rgba(10, 29, 56, 0.95), rgba(16, 43, 80, 0.86)),
+                  url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=85') center/cover;
+      color: var(--white);
+    }
+    .admission .section-kicker { color: var(--gold-light); }
+    .admission .section-title { color: var(--white); }
+    .admission .section-lead { color: #dce6f2; }
+    .admission-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .admission-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .admission-points div {
+      border-left: 3px solid var(--gold);
+      padding-left: 12px;
+      font-size: 13.5px;
+      color: #e4ecf6;
+    }
+    .enquiry {
+      background: var(--white);
+      color: var(--ink);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--gold);
+    }
+    .enquiry h3 {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      color: var(--navy);
+      margin: 0 0 6px;
+    }
+    .enquiry > p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+    .field { margin-bottom: 13px; }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #36475e;
+      margin-bottom: 5px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      border: 1px solid #d4dce6;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 13.5px;
+      background: var(--white);
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: 2px solid rgba(214, 168, 75, 0.45);
+      border-color: var(--gold);
+    }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gold-pale);
+      border: 1px solid var(--gold);
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+    }
+    .toggle-row input { width: 17px; height: 17px; accent-color: var(--crimson); }
+    .form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .btn-whatsapp {
+      background: #16a34a;
+      color: var(--white);
+    }
+    .btn-whatsapp:hover {
+      background: #15803d;
+      color: var(--white);
+      box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35);
+    }
+    .form-feedback {
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      display: none;
+    }
+    .form-feedback.show { display: block; }
+    .form-feedback.error { background: #fef2f2; color: var(--crimson); border: 1px solid #fecaca; }
+    .form-feedback.success { background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--navy-dark);
+      color: #d6e1ee;
+      padding: 58px 0 0;
+      border-top: 4px solid var(--gold);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr 0.85fr 1.25fr;
+      gap: 34px;
+      padding-bottom: 42px;
+    }
+    .footer-brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .footer-brand {
+      font-family: Georgia, serif;
+      font-size: 18px;
+      color: var(--white);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .footer-col h4 {
+      font-size: 12.5px;
+      color: var(--gold-light);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin: 0 0 15px;
+    }
+    .footer-col p, .footer-col a {
+      font-size: 13px;
+      color: #c4d0df;
+      margin: 8px 0;
+    }
+    .footer-col a { display: block; transition: color 0.2s; }
+    .footer-col a:hover { color: var(--gold-light); }
+    .copyright {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 16px 0;
+      font-size: 12px;
+      color: #a9b8ca;
+    }
+    .copyright .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .nav-cta { display: none; }
+      .menu-toggle { display: block; }
+      nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        box-shadow: var(--shadow);
+        padding: 14px 4% 20px;
+        max-height: 75vh;
+        overflow-y: auto;
+        border-bottom: 3px solid var(--gold);
+      }
+      nav.open { display: block; }
+      nav ul { display: block; }
+      nav > ul > li > a { padding: 12px; }
+      .dropdown {
+        display: none;
+        position: static;
+        box-shadow: none;
+        border: 0;
+        background: var(--cream);
+        margin: 4px 10px;
+      }
+      .dropdown.show { display: block; }
+      .hero-content { grid-template-columns: 1fr; padding: 56px 0 92px; }
+      .exec-card { grid-template-columns: 1fr; }
+      .exec-portrait-col { border-right: 0; border-bottom: 4px solid var(--gold); }
+      .program-grid { grid-template-columns: 1fr; }
+      .careers-grid { grid-template-columns: repeat(3, 1fr); }
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+      .doc-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 700px) {
+      section { padding: 58px 0; }
+      .top-links { display: none; }
+      .topbar .container, .contactbar .container { justify-content: center; text-align: center; }
+      .brand-logo { width: 52px; height: 52px; }
+      .brand-text { font-size: 14.5px; }
+      .about-grid, .admission-grid, .cred-grid, .assoc-grid { grid-template-columns: 1fr; gap: 24px; }
+      .about-photo { min-height: 280px; }
+      .pillars, .stats-grid, .careers-grid, .gallery-grid, .doc-grid, .form-actions { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .program-card { grid-template-columns: 1fr; }
+      .program-image { min-height: 180px; }
+      .features-grid, .footer-grid { grid-template-columns: 1fr; }
+      .exec-body, .chairman-msg-body { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== REUSABLE PCHE INLINE SVG CREST DEFINITION ===== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+    <symbol id="pche-crest" viewBox="0 0 220 220">
+      <defs>
+        <path id="topArc" d="M 28,110 A 82,82 0 1,1 192,110" />
+        <path id="bottomArc" d="M 32,126 A 80,80 0 0,0 188,126" />
+      </defs>
+      <!-- Outer White & Navy Rings -->
+      <circle cx="110" cy="110" r="106" fill="#ffffff" stroke="#102b50" stroke-width="5"/>
+      <circle cx="110" cy="110" r="76" fill="#ffffff" stroke="#102b50" stroke-width="2.5"/>
+      <!-- Circular College Name -->
+      <text font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#102b50" letter-spacing="0.8">
+        <textPath href="#topArc" startOffset="50%" text-anchor="middle">PATNA COLLEGE OF HIGHER EDUCATION</textPath>
+      </text>
+      <!-- Navy Shield -->
+      <path d="M 62,56 L 110,46 L 158,56 L 158,126 C 158,154 134,170 110,178 C 86,170 62,154 62,126 Z" fill="#ffffff" stroke="#102b50" stroke-width="4"/>
+      <!-- Graduation Cap Atop Shield -->
+      <polygon points="110,27 142,40 110,52 78,40" fill="#102b50"/>
+      <path d="M 90,45 L 90,56 C 98,61 122,61 130,56 L 130,45" fill="#102b50"/>
+      <line x1="138" y1="41" x2="138" y2="59" stroke="#102b50" stroke-width="2.5"/>
+      <circle cx="138" cy="61" r="3" fill="#d6a84b"/>
+      <!-- Circuit Traces on Left -->
+      <g stroke="#102b50" stroke-width="1.8" fill="none">
+        <path d="M 52,66 L 52,86 L 62,96"/>
+        <path d="M 44,76 L 44,94 L 58,106"/>
+        <path d="M 38,88 L 38,104 L 54,114"/>
+      </g>
+      <circle cx="52" cy="64" r="2.5" fill="#102b50"/>
+      <circle cx="44" cy="74" r="2.5" fill="#102b50"/>
+      <circle cx="38" cy="86" r="2.5" fill="#102b50"/>
+      <!-- Rising Orange Sun & Upward Arrow -->
+      <circle cx="110" cy="100" r="20" fill="#f97316"/>
+      <g stroke="#f97316" stroke-width="2.2">
+        <line x1="110" y1="68" x2="110" y2="75"/>
+        <line x1="90" y1="74" x2="95" y2="80"/>
+        <line x1="130" y1="74" x2="125" y2="80"/>
+        <line x1="78" y1="88" x2="85" y2="92"/>
+        <line x1="142" y1="88" x2="135" y2="92"/>
+      </g>
+      <polygon points="110,64 123,82 115,82 115,114 105,114 105,82 97,82" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+      <!-- Green/Orange Bar Graph with Growth Arrow -->
+      <rect x="122" y="102" width="7" height="14" fill="#65a30d"/>
+      <rect x="131" y="95" width="7" height="21" fill="#f97316"/>
+      <rect x="140" y="87" width="7" height="29" fill="#65a30d"/>
+      <path d="M 118,98 Q 134,92 148,74" fill="none" stroke="#65a30d" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="150,70 142,74 149,80" fill="#65a30d"/>
+      <!-- Open Green & Navy Book -->
+      <path d="M 48,124 Q 80,114 110,130 Q 140,114 172,124 L 164,132 Q 138,122 110,136 Q 82,122 56,132 Z" fill="#65a30d"/>
+      <path d="M 44,134 Q 80,124 110,140 Q 140,124 176,134 L 168,142 Q 138,132 110,146 Q 82,132 52,142 Z" fill="#102b50"/>
+      <!-- Bold PCHE with Orange E -->
+      <text x="110" y="167" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-size="27" font-weight="900" letter-spacing="1">
+        <tspan fill="#102b50">PCH</tspan><tspan fill="#f97316">E</tspan>
+      </text>
+      <!-- Bottom Orange Ribbon -->
+      <path d="M 28,158 Q 110,206 192,158 L 184,174 Q 110,220 36,174 Z" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+      <text font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="900" fill="#ffffff" letter-spacing="0.8">
+        <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">YOUR SUCCESS, OUR MISSION</textPath>
+      </text>
+    </symbol>
+  </svg>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="approval-pill">
+        <span class="dot"></span>
+        <span>Approved by AICTE (New Delhi) &bull; Affiliated by AKU (Patna)</span>
+      </div>
+      <div class="top-links">
+        <a href="#chairman">Chairman's Message</a>
+        <a href="#leadership">Managing Director &amp; Principal</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#documents">Documents</a>
+        <a href="#contact">Contact</a>
+        <a href="#admissions">Admission Enquiry</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CONTACT BAR ===== -->
+  <div class="contactbar">
+    <div class="container">
+      <div class="contact-group">
+        <span>&#9742; <a href="tel:+919386107090">9386107090</a>, <a href="tel:+919296788041">9296788041</a>, <a href="tel:+919296788043">9296788043</a></span>
+        <span>&#9993; <a href="mailto:info@patnacollegeofhighereducation.com">info@patnacollegeofhighereducation.com</a></span>
+      </div>
+      <div>&#128205; Near Bhootnath Metro Station, Patna-800030</div>
+    </div>
+  </div>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header>
+    <div class="container navwrap">
+      <a class="brand" href="#home">
+        <svg class="brand-logo" aria-label="PCHE Crest Logo"><use href="#pche-crest"></use></svg>
+        <span class="brand-text">
+          PATNA COLLEGE OF<br>HIGHER EDUCATION
+          <small>LEARN, EXPERIENCE &amp; EXECUTE</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li>
+            <a href="#about">About &#9662;</a>
+            <div class="dropdown">
+              <a href="#about">About College</a>
+              <a href="#chairman">Chairman's Message</a>
+              <a href="#leadership">Managing Director &amp; Principal</a>
+              <a href="#facilities">Campus Facilities</a>
+            </div>
+          </li>
+          <li>
+            <a href="#programmes">Programmes &#9662;</a>
+            <div class="dropdown">
+              <a href="#bca">BCA (Computer Application)</a>
+              <a href="#bba">BBA (Business Administration)</a>
+              <a href="#careers">Career Opportunities</a>
+            </div>
+          </li>
+          <li><a href="#documents">Documents</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn nav-cta" href="#admissions">Apply / Enquire Now &#8599;</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO SLIDER (3 SLIDES) ===== -->
+    <section class="hero" id="home" style="padding:0;">
+      <!-- Slide 1 -->
+      <article class="slide active" style="background-image:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=85');">
+        <div class="hero-content">
+          <div>
+            <span class="eyebrow">ADMISSION OPEN &bull; BCA &amp; BBA</span>
+            <h1>Learn, Experience &amp; Execute Your Future.</h1>
+            <p>Patna College of Higher Education — Approved by AICTE (New Delhi) &amp; Affiliated by Aryabhatta Knowledge University (AKU), Patna. Industry-ready undergraduate education in Computer Applications &amp; Management.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#admissions">Apply for Admission &#8599;</a>
+              <a class="btn-outline" href="#programmes">Explore Programmes</a>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <span class="tag">OFFICIAL HIGHLIGHTS</span>
+            <h2>3-Year Undergraduate Degree</h2>
+            <p>Build a career-ready foundation with modern labs, mentorship, and placement support.</p>
+            <ul>
+              <li><strong>BCA &amp; BBA</strong> (3-Year Full-Time Degree)</li>
+              <li>Approved by <strong>AICTE (New Delhi)</strong></li>
+              <li>Affiliated by <strong>AKU (Patna)</strong></li>
+              <li><strong>100% Campus Placement Assistance</strong></li>
+            </ul>
+            <a class="hero-card-link" href="#documents">View Documents Required &rarr;</a>
+          </aside>
+        </div>
+      </article>
+
+      <!-- Slide 2 -->
+      <article class="slide" style="background-image:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=85');">
+        <div class="hero-content">
+          <div>
+            <span class="eyebrow gold-pill">BIHAR STUDENT CREDIT CARD YOJANA</span>
+            <h1>पढ़ना, रहना एवं खाना बिल्कुल मुफ़्त</h1>
+            <p>बिहार स्टूडेंट क्रेडिट कार्ड योजना के माध्यम से BCA एवं BBA की उच्च शिक्षा प्राप्त करें। PCHE प्रदान करता है संपूर्ण छात्रवृत्ति मार्गदर्शन, स्मार्ट क्लासरूम और सुरक्षित हॉस्टल सुविधा।</p>
+            <div class="hero-actions">
+              <a class="btn btn-crimson" href="#admissions">Enquire for BSCC Yojana &#8599;</a>
+              <a class="btn-outline" href="#documents">Check Required Documents</a>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <span class="tag">STUDENT SUPPORT SCHEME</span>
+            <h2>Free Education, Hostel &amp; Mess Support</h2>
+            <p>Pursue your higher education dreams without financial barriers through Bihar Student Credit Card Yojana.</p>
+            <ul>
+              <li>Tuition, Hostel &amp; Mess covered via BSCC</li>
+              <li>Dedicated documentation assistance desk</li>
+              <li>Well-maintained Hostel &amp; Mess facility</li>
+            </ul>
+            <a class="hero-card-link" href="#admissions">Connect with Admission Desk &rarr;</a>
+          </aside>
+        </div>
+      </article>
+
+      <!-- Slide 3 -->
+      <article class="slide" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1920&q=85');">
+        <div class="hero-content">
+          <div>
+            <span class="eyebrow">GUIDED BY VISIONARY LEADERSHIP</span>
+            <h1>Your Success Is Our Mission.</h1>
+            <p>Led by Chairman Mr. Sanjay Kumar and Managing Director &amp; Principal Mr. Sanu Kumar (11+ years of combined academic &amp; IT industry experience), preparing students for high-growth careers in Tech, AI, Management, and Education.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#chairman">Chairman's Message &#8599;</a>
+              <a class="btn-outline" href="#leadership">Meet Managing Director &amp; Principal</a>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <span class="tag">ACADEMIC LEADERSHIP</span>
+            <h2>Guided by Industry &amp; Academic Experts</h2>
+            <p>Combining visionary governance with practical execution in Computer Applications &amp; Management.</p>
+            <ul>
+              <li>High-Tech Computer Labs &amp; 24&times;7 Wi-Fi</li>
+              <li>Industrial Collaborations &amp; Workshops</li>
+              <li>100% Campus Placement Assistance</li>
+            </ul>
+            <a class="hero-card-link" href="#admissions">Connect with Admission Desk &rarr;</a>
+          </aside>
+        </div>
+      </article>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls">
+        <button class="slider-btn prev" id="prevSlide" aria-label="Previous slide">&#8249;</button>
+        <div class="dots" id="sliderDots"></div>
+        <button class="slider-btn next" id="nextSlide" aria-label="Next slide">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- ===== SCROLLING NOTICE TICKER ===== -->
+    <div class="notice-bar" id="notices">
+      <div class="notice-label">&#128226; ADMISSION UPDATES</div>
+      <div class="ticker">
+        <div class="ticker-track">
+          ADMISSIONS OPEN FOR BCA &amp; BBA (3-Year Degree) &nbsp;&bull;&nbsp;
+          Approved by AICTE (New Delhi) &amp; Affiliated by AKU (Patna) &nbsp;&bull;&nbsp;
+          पढ़ना, रहना एवं खाना बिल्कुल मुफ़्त — बिहार स्टूडेंट क्रेडिट कार्ड योजना के माध्यम से &nbsp;&bull;&nbsp;
+          100% Campus Placement Assistance &nbsp;&bull;&nbsp;
+          Call Admission Desk: 9386107090, 9296788041, 9296788043
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <div class="photo-caption">
+            <strong>Patna College of Higher Education</strong>
+            <span>Near Bhootnath Metro Station, Patna-800030, Bihar</span>
+          </div>
+        </div>
+        <div>
+          <span class="section-kicker">ABOUT PCHE</span>
+          <h2 class="section-title">Empowering Students to Learn, Experience &amp; Execute.</h2>
+          <p class="section-lead" style="margin-bottom:16px;">
+            Patna College of Higher Education (PCHE) is committed to delivering career-focused undergraduate education in Computer Applications (BCA) and Business Administration (BBA). With smart classrooms, high-tech computer labs, and strong industry orientation, we transform ambitious students into skilled professionals.
+          </p>
+          <div class="approval-badges">
+            <span class="badge-chip">&#9989; Approved by AICTE (New Delhi)</span>
+            <span class="badge-chip">&#127891; Affiliated by AKU (Patna)</span>
+          </div>
+          <div class="pillars">
+            <div class="pillar">
+              <b>Learn</b>
+              <p>Strong conceptual foundation in IT, AI, and Management.</p>
+            </div>
+            <div class="pillar">
+              <b>Experience</b>
+              <p>Hands-on labs, projects, workshops, and industry exposure.</p>
+            </div>
+            <div class="pillar">
+              <b>Execute</b>
+              <p>100% placement assistance to launch successful careers.</p>
+            </div>
+          </div>
+          <a class="text-link" href="#leadership">Meet Our Principal-cum-Managing Director &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEY STATS BAR ===== -->
+    <div class="stats">
+      <div class="container stats-grid">
+        <div class="stat">
+          <strong>2</strong>
+          <span>Undergraduate Programmes (BCA &amp; BBA)</span>
+        </div>
+        <div class="stat">
+          <strong>3 Years</strong>
+          <span>AICTE &amp; AKU Recognised Duration</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Campus Placement Assistance</span>
+        </div>
+        <div class="stat">
+          <strong>24&times;7</strong>
+          <span>Wi-Fi &amp; Smart Campus Facilities</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== CHAIRMAN'S MESSAGE SECTION ===== -->
+    <section class="chairman-section" id="chairman">
+      <div class="container">
+        <span class="section-kicker">FROM THE CHAIRMAN'S DESK</span>
+        <h2 class="section-title">Empowering Bihar's Youth Through Accessible, Quality Higher Education.</h2>
+
+        <div class="exec-card">
+          <!-- Left Chairman Portrait Column -->
+          <div class="exec-portrait-col">
+            <div class="portrait-frame" aria-label="Portrait of Chairman Mr. Sanjay Kumar">
+              <img
+                id="chairmanPhoto"
+                class="portrait-img"
+                src="Chairman.jpeg"
+                alt="Mr. Sanjay Kumar - Chairman, Patna College of Higher Education"
+                onerror="this.style.display='none'; document.getElementById('chairmanPortraitFallback').classList.add('show');"
+              >
+              <div id="chairmanPortraitFallback" class="portrait-monogram" aria-hidden="true">
+                <span class="cap-icon">&#127963;</span>
+                <span class="initials">SK</span>
+              </div>
+            </div>
+
+            <label class="photo-upload-btn" for="chairmanPhotoInput" title="Upload and preview Chairman's photograph">
+              &#128247; Change Photo
+              <input type="file" id="chairmanPhotoInput" accept="image/*" hidden>
+            </label>
+
+            <h3 class="exec-name">Mr. Sanjay Kumar</h3>
+            <div class="exec-role">Chairman</div>
+
+            <div class="exp-badge">
+              <strong>Patna College of Higher Education</strong>
+              <span>Patna, Bihar &bull; Vision &amp; Governance</span>
+            </div>
+
+            <div class="exec-contact">
+              <div>&#128205; Patna, Bihar</div>
+              <div>&#9993; <a href="mailto:Sanjayje321@gmail.com">Sanjayje321@gmail.com</a></div>
+            </div>
+          </div>
+
+          <!-- Right Chairman's Message Column -->
+          <div class="chairman-msg-body">
+            <p>
+              <strong>Dear Students and Parents,</strong>
+            </p>
+            <p>
+              Welcome to <strong>Patna College of Higher Education (PCHE)</strong>. When we envisioned this institution in the heart of Patna, our guiding belief was simple yet profound: every deserving student in Bihar should have access to modern, career-oriented higher education in Computer Applications and Business Management—without financial barriers standing in the way of their dreams. Through initiatives such as the <strong>Bihar Student Credit Card Yojana</strong>, we are proud to make quality education, safe hostel accommodation, and holistic mentorship accessible to aspiring learners from all walks of life.
+            </p>
+            <p>
+              In today's rapidly evolving world of Artificial Intelligence, Software Engineering, Data Science, and Digital Business, a degree alone is not enough. Guided by our motto, <em>"Learn, Experience &amp; Execute,"</em> PCHE is dedicated to bridging the gap between classroom academics and real-world industry expectations—combining AICTE-approved, AKU-affiliated curricula with high-tech labs, smart classrooms, and dedicated placement support.
+            </p>
+            <p>
+              Our goal is to nurture not only skilled professionals, but also ethical, confident leaders ready to excel in IT, management, entrepreneurship, and public service. I warmly invite you to join the PCHE family, where <em>"Your Success, Our Mission"</em> guides every step of your academic journey.
+            </p>
+
+            <div class="chairman-signature">
+              <div>
+                <strong>Mr. Sanjay Kumar</strong>
+                <span>Chairman, Patna College of Higher Education, Patna</span>
+              </div>
+              <span class="motto-stamp">Your Success, Our Mission</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRINCIPAL-CUM-MANAGING DIRECTOR SECTION ===== -->
+    <section class="leadership" id="leadership">
+      <div class="container">
+        <span class="section-kicker">INSTITUTIONAL LEADERSHIP</span>
+        <h2 class="section-title">Managing Director &amp; Principal</h2>
+        <p class="section-lead">Guided by seasoned academic and technology leadership dedicated to student excellence, institutional quality, and industry-ready skill development.</p>
+
+        <div class="exec-card">
+          <!-- Left Executive Portrait Column -->
+          <div class="exec-portrait-col">
+            <div class="portrait-frame" aria-label="Portrait of Mr. Sanu Kumar">
+              <img
+                id="principalPhoto"
+                class="portrait-img"
+                src="Principal.jpg"
+                alt="Mr. Sanu Kumar - Managing Director &amp; Principal"
+                onerror="this.style.display='none'; document.getElementById('mdPortraitFallback').classList.add('show');"
+              >
+              <div id="mdPortraitFallback" class="portrait-monogram" aria-hidden="true">
+                <span class="cap-icon">&#127891;</span>
+                <span class="initials">SK</span>
+              </div>
+            </div>
+
+            <label class="photo-upload-btn" for="mdPhotoInput" title="Preview pic_resized.jpg or replace portrait image">
+              &#128247; Change Photo
+              <input type="file" id="mdPhotoInput" accept="image/*" hidden>
+            </label>
+
+            <h3 class="exec-name">Mr. Sanu Kumar</h3>
+            <div class="exec-role">Managing Director &amp; Principal</div>
+
+            <div class="exp-badge">
+              <strong>11+ Years Total Experience</strong>
+              <span>Academic &amp; Industry &bull; PhD (Pursuing) | MCA | BCA</span>
+            </div>
+
+            <div class="exec-contact">
+              <div>&#128205; Patna, Bihar</div>
+              <div>&#9742; <a href="tel:+919931845331">+91 9931845331</a></div>
+              <div>&#9993; <a href="mailto:sanu.sanuonly@gmail.com">sanu.sanuonly@gmail.com</a></div>
+            </div>
+          </div>
+
+          <!-- Right Executive Profile & 3-Tab Explorer -->
+          <div class="exec-body">
+            <blockquote class="exec-quote">
+              "At Patna College of Higher Education, our mission is to bridge academic fundamentals with real-world execution. With over a decade of combined academic and industry experience across Computer Science, Big Data, Cybersecurity, and Software Development, we are committed to mentoring every student to learn deeply, think critically, and succeed globally."
+            </blockquote>
+
+            <!-- Prestigious Academic & Industry Associations Highlight -->
+            <div class="assoc-banner">
+              <div class="assoc-banner-title">Academic, School &amp; IT Industry Background</div>
+              <div class="assoc-chips">
+                <span class="assoc-chip">&#127979; Higher Education: Assistant Professor</span>
+                <span class="assoc-chip">&#128218; School Education: PGT Computer Teacher</span>
+                <span class="assoc-chip">&#128187; IT &amp; Big Data: Hadoop &amp; MySQL-Java Developer</span>
+              </div>
+            </div>
+
+            <div class="expertise-label">Core Expertise</div>
+            <div class="pill-wrap">
+              <span class="skill-pill">Teaching &amp; Mentoring</span>
+              <span class="skill-pill">Big Data &amp; Hadoop</span>
+              <span class="skill-pill">Cybersecurity &amp; Ethical Hacking</span>
+              <span class="skill-pill">Java / Python / C / C++</span>
+              <span class="skill-pill">RDBMS / SQL / Oracle / MySQL</span>
+              <span class="skill-pill">Web Technology</span>
+              <span class="skill-pill">AI &amp; Emerging Technology</span>
+              <span class="skill-pill">NAAC / AICTE Documentation</span>
+              <span class="skill-pill">Academic Coordination</span>
+            </div>
+
+            <!-- Interactive 3-Tab Credential Explorer -->
+            <div class="cred-tabs" role="tablist" aria-label="Principal-cum-MD Credentials">
+              <button class="cred-tab-btn active" role="tab" aria-selected="true" data-tab="tab-exp">Experience &amp; Associations</button>
+              <button class="cred-tab-btn" role="tab" aria-selected="false" data-tab="tab-edu">Education &amp; Technical Proficiencies</button>
+              <button class="cred-tab-btn" role="tab" aria-selected="false" data-tab="tab-res">Research, FDPs &amp; Workshops</button>
+            </div>
+
+            <!-- Tab 1: Experience & Associations -->
+            <div class="cred-panel active" id="tab-exp" role="tabpanel">
+              <div class="cred-grid">
+                <div class="cred-box">
+                  <h4>11+ Years Combined Academic &amp; Industry Experience</h4>
+                  <p style="font-size:13px;color:#36475e;margin:0 0 10px;">
+                    <strong>10+ Years Total Experience</strong> spanning higher education teaching, senior secondary computer education, and enterprise Big Data &amp; software development:
+                  </p>
+
+                  <div class="assoc-group-title">Higher Education &mdash; Assistant Professor</div>
+                  <div class="assoc-grid">
+                    <div class="assoc-card">
+                      <span class="assoc-role">Assistant Professor</span>
+                      <span class="assoc-inst">CIMAGE Group of Institutions, Patna</span>
+                    </div>
+                    <div class="assoc-card">
+                      <span class="assoc-role">Assistant Professor</span>
+                      <span class="assoc-inst">ISM, Patna</span>
+                    </div>
+                    <div class="assoc-card">
+                      <span class="assoc-role">Assistant Professor</span>
+                      <span class="assoc-inst">Xavier University, Patna</span>
+                    </div>
+                    <div class="assoc-card">
+                      <span class="assoc-role">Assistant Professor</span>
+                      <span class="assoc-inst">JD Women's College, Patna</span>
+                    </div>
+                  </div>
+
+                  <div class="assoc-group-title">School Education &mdash; PGT Computer Teacher</div>
+                  <div class="assoc-grid" style="grid-template-columns:1fr;">
+                    <div class="assoc-card">
+                      <span class="assoc-role">PGT Computer Teacher</span>
+                      <span class="assoc-inst">Patliputra Central School, Khagaria</span>
+                    </div>
+                  </div>
+
+                  <div class="assoc-group-title">IT &amp; Big Data Industry &mdash; Inferlytics, Gurugram</div>
+                  <div class="assoc-grid">
+                    <div class="assoc-card">
+                      <span class="assoc-role">Hadoop Developer</span>
+                      <span class="assoc-inst">Inferlytics, Gurugram</span>
+                    </div>
+                    <div class="assoc-card">
+                      <span class="assoc-role">MySQL-Java Developer</span>
+                      <span class="assoc-inst">Inferlytics, Gurugram</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cred-box">
+                  <h4>Key Leadership Strengths</h4>
+                  <ul class="cred-list">
+                    <li>Academic leadership, teamwork &amp; problem solving</li>
+                    <li>Student mentoring, project guidance &amp; academic coordination</li>
+                    <li>Curriculum development &amp; technical workshop facilitation</li>
+                    <li>AICTE / NAAC documentation &amp; institutional quality initiatives</li>
+                    <li>Industry-oriented teaching connecting theory with practical exposure</li>
+                    <li>Strong communication and classroom management</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Education & Technical Proficiencies -->
+            <div class="cred-panel" id="tab-edu" role="tabpanel">
+              <div class="cred-grid">
+                <div class="cred-box">
+                  <h4>Academic Qualifications</h4>
+                  <ul class="edu-list">
+                    <li>
+                      <strong>PhD (Pursuing &mdash; Enrolled 2025)</strong>
+                      <span>SAM Global University, Bhopal</span>
+                    </li>
+                    <li>
+                      <strong>Master of Computer Applications (MCA) &mdash; 66%</strong>
+                      <span>Indira Gandhi National Open University (IGNOU), 2019</span>
+                    </li>
+                    <li>
+                      <strong>Bachelor of Computer Applications (BCA) &mdash; 68%</strong>
+                      <span>Indira Gandhi National Open University (IGNOU), 2015</span>
+                    </li>
+                    <li>
+                      <strong>I.Sc (Intermediate of Science)</strong>
+                      <span>Dr. N U Yadav College, Madhepura</span>
+                    </li>
+                    <li>
+                      <strong>Matriculation</strong>
+                      <span>BHSP Pipra, Khagaria</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="cred-box">
+                  <h4>Technical Proficiencies</h4>
+                  <div class="tech-row"><strong>Big Data:</strong> Hadoop, HDFS, MapReduce, Pig, Hive, Sqoop, Kafka, HBase</div>
+                  <div class="tech-row"><strong>Programming:</strong> Python, Java, C, C++, FoxPro</div>
+                  <div class="tech-row"><strong>Databases:</strong> Oracle, MySQL, SQL, DBMS, RDBMS</div>
+                  <div class="tech-row"><strong>Cybersecurity:</strong> Ethical Hacking, Penetration Testing, Network Security</div>
+                  <div class="tech-row"><strong>Web Tech:</strong> HTML, CSS, JavaScript</div>
+                  <div class="tech-row"><strong>Core Concepts:</strong> OOP, Data Structures, OS, Computer Networks</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Research, FDPs & Workshops -->
+            <div class="cred-panel" id="tab-res" role="tabpanel">
+              <div class="cred-grid">
+                <div class="cred-box">
+                  <h4>Research &amp; Academic Engagements</h4>
+                  <ul class="cred-list">
+                    <li><strong>Published Paper:</strong> "Artificial Intelligence for Stock Market Forecasting: Emerging Approaches and Analytics" (ISSN 1000-6052; DOI: 10.5281/zenodo.21424768).</li>
+                    <li><strong>Sustainovate 2025:</strong> Presented "Synergizing Big Data with AI and Machine Learning: Exploring Possibilities Beyond Challenges".</li>
+                    <li><strong>ICATEET-2026:</strong> Presented on Cybersecurity &amp; Data Privacy Challenges in Genomic Research.</li>
+                    <li><strong>National Conference (2024):</strong> Presenter on Sustainable IT Growth.</li>
+                    <li><strong>Project Guide:</strong> Mentored Final-Year BCA batches (2021&ndash;24, 2022&ndash;25, 2023&ndash;26).</li>
+                  </ul>
+                </div>
+                <div class="cred-box">
+                  <h4>FDPs &amp; Workshops Conducted</h4>
+                  <ul class="cred-list">
+                    <li><strong>FDPs:</strong> UGC-MMTTC (Green Energy Audit, Sep 2025), C-DAC Patna (Revolutionizing AI with LLMs, Jul&ndash;Aug 2025), CEMCA AKU (Tech-Enabled Learning, 2025), AI with Python (2025), High-Impact Journal Research Writing, Emotional Intelligence for Academic Leaders, and Counselling Grounding.</li>
+                    <li><strong>Workshops &amp; Courses Conducted:</strong> Big Data &amp; Hadoop Ecosystem, Basic Computer Certificate Course, Python Programming, and Ethical Hacking.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACADEMIC PROGRAMMES & BSCC BANNER ===== -->
+    <section class="programs" id="programmes">
+      <div class="container">
+        <span class="section-kicker">OUR COURSES</span>
+        <h2 class="section-title">AICTE Approved &amp; AKU Affiliated Programmes</h2>
+        <p class="section-lead">Choose a 3-year career-focused undergraduate degree designed to build technical mastery, management acumen, and employability.</p>
+
+        <div class="program-grid">
+          <article class="program-card" id="bca">
+            <div class="program-image" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85');"></div>
+            <div class="program-body">
+              <span class="program-code">UNDERGRADUATE IT PROGRAMME</span>
+              <h3>BCA (Bachelor of Computer Application)</h3>
+              <p>Master software development, web design, databases, Python, Java, Big Data, Cybersecurity, and Artificial Intelligence through hands-on lab training.</p>
+              <div class="program-meta">
+                <span>Duration: 3 Years</span>
+                <span>AICTE Approved</span>
+                <span>AKU Patna</span>
+              </div>
+              <a class="text-link" href="#admissions">Enquire for BCA &rarr;</a>
+            </div>
+          </article>
+
+          <article class="program-card" id="bba">
+            <div class="program-image" style="background-image:url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85');"></div>
+            <div class="program-body">
+              <span class="program-code">UNDERGRADUATE MANAGEMENT PROGRAMME</span>
+              <h3>BBA (Bachelor of Business Administration)</h3>
+              <p>Develop corporate leadership, digital marketing, finance, HR, communication, and entrepreneurship skills tailored for modern business enterprises.</p>
+              <div class="program-meta">
+                <span>Duration: 3 Years</span>
+                <span>AICTE Approved</span>
+                <span>AKU Patna</span>
+              </div>
+              <a class="text-link" href="#admissions">Enquire for BBA &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Bihar Student Credit Card Yojana Banner -->
+        <div class="bscc-banner">
+          <div>
+            <span class="bscc-badge">GOVERNMENT OF BIHAR SCHEME</span>
+            <h3>पढ़ना, रहना एवं खाना बिल्कुल मुफ़्त — बिहार स्टूडेंट क्रेडिट कार्ड योजना के माध्यम से</h3>
+            <p>Complete guidance &amp; documentation support available at our campus admission desk for eligible Bihar students.</p>
+          </div>
+          <a class="btn" href="#admissions">Apply via BSCC Yojana &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAREER OPPORTUNITIES ===== -->
+    <section class="careers" id="careers">
+      <div class="container">
+        <span class="section-kicker">CAREER OPPORTUNITIES</span>
+        <h2 class="section-title">आप बन सकते हैं — High-Growth Career Pathways</h2>
+        <p class="section-lead">Our industry-aligned curriculum and 100% campus placement assistance prepare graduates for leading roles across IT, AI, digital business, and education.</p>
+
+        <div class="careers-grid">
+          <div class="career-card">
+            <span class="career-icon">&#128200;</span>
+            <h3>Digital Marketing Expert</h3>
+          </div>
+          <div class="career-card">
+            <span class="career-icon">&#127760;</span>
+            <h3>Website Designer &amp; Developer</h3>
+          </div>
+          <div class="career-card">
+            <span class="career-icon">&#128187;</span>
+            <h3>Software Designer &amp; Developer</h3>
+          </div>
+          <div class="career-card">
+            <span class="career-icon">&#128202;</span>
+            <h3>Data Scientist</h3>
+          </div>
+          <div class="career-card">
+            <span class="career-icon">&#129302;</span>
+            <h3>AI Expert</h3>
+          </div>
+        </div>
+
+        <div class="career-callout">
+          <div class="career-callout-text">
+            <strong>नोट: सरकारी एवं प्राइवेट स्कूलों में कंप्यूटर टीचर बनने का सुनहरा अवसर!</strong>
+            <span>Golden opportunity to build a respected career as a Computer Teacher in Government &amp; Private Schools.</span>
+          </div>
+          <div class="placement-ribbon">&#127942; 100% Placement Assistance</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAMPUS FACILITIES (8 BROCHURE FACILITIES) ===== -->
+    <section id="facilities">
+      <div class="container">
+        <span class="section-kicker">INFRASTRUCTURE &amp; SUPPORT</span>
+        <h2 class="section-title">World-Class Campus Facilities</h2>
+        <p class="section-lead">Everything students need for focused learning, practical innovation, and comfortable campus life in Patna.</p>
+
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon">&#127979;</div>
+            <h3>Smart Classrooms</h3>
+            <p>Audio-visual enabled interactive classrooms for engaging lectures and presentations.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">&#128187;</div>
+            <h3>High-Tech Computer Lab</h3>
+            <p>Modern workstations with latest programming, database, and analytics tools.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">&#128218;</div>
+            <h3>Smart Library</h3>
+            <p>Rich collection of academic textbooks, reference journals, and digital resources.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">&#127968;</div>
+            <h3>Well Maintained Hostel &amp; Mess Facility</h3>
+            <p>Clean, comfortable student accommodation with nutritious daily meals.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">&#128246;</div>
+            <h3>24&times;7 Wi-Fi Facility</h3>
+            <p>High-speed campus-wide internet connectivity for uninterrupted research and coding.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">&#128249;</div>
+            <h3>CCTV Surveillance</h3>
+            <p>Round-the-clock monitored campus ensuring a safe and disciplined environment.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">&#129309;</div>
+            <h3>Industrial Collaborations</h3>
+            <p>Industry workshops, guest lectures, and practical exposure with tech experts.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">&#128188;</div>
+            <h3>100% Campus Placement Assistance</h3>
+            <p>Dedicated career cell for resume building, interview prep, and placement drives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INTERACTIVE DOCUMENTS REQUIRED CHECKLIST ===== -->
+    <section class="documents-section" id="documents">
+      <div class="container">
+        <span class="section-kicker">ADMISSION CHECKLIST</span>
+        <h2 class="section-title">Documents Required for Admission</h2>
+        <p class="section-lead">Keep the following 12 documents ready for smooth admission and Bihar Student Credit Card verification. Tick each item to track your readiness.</p>
+
+        <div class="doc-box">
+          <div class="doc-header">
+            <strong>Interactive Readiness Tracker</strong>
+            <span class="doc-counter" id="docCounter">0 of 12 documents ready</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="docProgress"></div>
+          </div>
+
+          <div class="doc-grid" id="docGrid">
+            <label class="doc-item"><input type="checkbox"><span>1. 10th Marksheet &amp; Certificate</span></label>
+            <label class="doc-item"><input type="checkbox"><span>2. 12th Marksheet &amp; Certificate</span></label>
+            <label class="doc-item"><input type="checkbox"><span>3. 12th Migration</span></label>
+            <label class="doc-item"><input type="checkbox"><span>4. 12th CLC/SLC</span></label>
+            <label class="doc-item"><input type="checkbox"><span>5. Adhaar Card</span></label>
+            <label class="doc-item"><input type="checkbox"><span>6. 2 Passport Size Photographs</span></label>
+            <label class="doc-item"><input type="checkbox"><span>7. Apaar Id</span></label>
+            <label class="doc-item"><input type="checkbox"><span>8. Caste, Residence &amp; Income Certificate</span></label>
+            <label class="doc-item"><input type="checkbox"><span>9. Personal Bank Account</span></label>
+            <label class="doc-item"><input type="checkbox"><span>10. Contact No.</span></label>
+            <label class="doc-item"><input type="checkbox"><span>11. E-Mail Id</span></label>
+            <label class="doc-item"><input type="checkbox"><span>12. Candidate's Signature</span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAMPUS GALLERY ===== -->
+    <section id="gallery">
+      <div class="container">
+        <span class="section-kicker">LIFE AT PCHE</span>
+        <h2 class="section-title">Campus Gallery</h2>
+        <p class="section-lead">Explore our vibrant academic spaces, labs, library, hostel, sports, and cultural celebrations.</p>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="High-Tech Computer Lab" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Computer+Lab'">
+            <div class="gallery-caption">High-Tech Computer Lab</div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="Smart Classrooms" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Smart+Classrooms'">
+            <div class="gallery-caption">Smart Classrooms</div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Smart Library" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Smart+Library'">
+            <div class="gallery-caption">Smart Library</div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80" alt="Hostel and Mess Facility" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Hostel+%26+Mess'">
+            <div class="gallery-caption">Hostel &amp; Mess Facility</div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=80" alt="Sports and Activities" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Sports+%26+Activities'">
+            <div class="gallery-caption">Sports &amp; Activities</div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Cultural Events" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Cultural+Events'">
+            <div class="gallery-caption">Cultural Events</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ADMISSIONS & ENQUIRY FORM ===== -->
+    <section class="admission" id="admissions">
+      <div class="container admission-grid">
+        <div>
+          <span class="section-kicker">ADMISSIONS OPEN</span>
+          <h2 class="section-title">Start Your Admission Enquiry Today</h2>
+          <p class="section-lead">Have questions about BCA, BBA, eligibility, campus hostel, or Bihar Student Credit Card Yojana? Submit your details and connect instantly via Email or WhatsApp.</p>
+          <div class="admission-points">
+            <div>&#10003; AICTE (New Delhi) Approved</div>
+            <div>&#10003; AKU (Patna) Affiliated</div>
+            <div>&#10003; Bihar Student Credit Card Support</div>
+            <div>&#10003; 100% Campus Placement Assistance</div>
+          </div>
+        </div>
+
+        <form class="enquiry" id="enquiryForm" novalidate>
+          <h3>Admission Enquiry Form</h3>
+          <p>Fill in your details and choose Email or WhatsApp to send your enquiry directly to our admission desk.</p>
+
+          <div class="field">
+            <label for="studentName">Student Name *</label>
+            <input id="studentName" name="studentName" required placeholder="Enter your full name">
+          </div>
+          <div class="field">
+            <label for="phone">Mobile Number *</label>
+            <input id="phone" name="phone" type="tel" required placeholder="10-digit mobile number">
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email address">
+          </div>
+          <div class="field">
+            <label for="course">Programme Interested In *</label>
+            <select id="course" name="course" required>
+              <option value="">Select programme</option>
+              <option value="BCA (Bachelor of Computer Application)">BCA (Bachelor of Computer Application)</option>
+              <option value="BBA (Bachelor of Business Administration)">BBA (Bachelor of Business Administration)</option>
+            </select>
+          </div>
+          <label class="toggle-row">
+            <input type="checkbox" id="bsccInterest" name="bsccInterest">
+            <span>Interested in Bihar Student Credit Card Yojana (Free Study, Hostel &amp; Mess)</span>
+          </label>
+          <div class="field">
+            <label for="message">Message (Optional)</label>
+            <textarea id="message" name="message" rows="2" placeholder="Any question about fees, hostel, or admission?"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="button" id="sendEmailBtn">&#9993; Send via Email</button>
+            <button class="btn btn-whatsapp" type="button" id="sendWhatsappBtn">&#128172; Send via WhatsApp</button>
+          </div>
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand-wrap">
+          <svg style="width:58px;height:58px;flex-shrink:0;" aria-label="PCHE Logo"><use href="#pche-crest"></use></svg>
+          <div class="footer-brand">PATNA COLLEGE OF<br>HIGHER EDUCATION</div>
+        </div>
+        <p style="font-size:13px;color:#c4d0df;max-width:300px;">
+          Learn, Experience &amp; Execute. Approved by AICTE (New Delhi) and Affiliated by AKU (Patna). Your Success, Our Mission.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#about">About College</a>
+        <a href="#chairman">Chairman's Message</a>
+        <a href="#leadership">Principal-cum-MD</a>
+        <a href="#facilities">Campus Facilities</a>
+        <a href="#documents">Documents Required</a>
+        <a href="#gallery">Campus Gallery</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programmes</h4>
+        <a href="#bca">BCA (3 Years)</a>
+        <a href="#bba">BBA (3 Years)</a>
+        <a href="#careers">Career Opportunities</a>
+        <a href="#admissions">Bihar Student Credit Card</a>
+        <a href="#admissions">Admission Enquiry</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>&#128205; Nandlal Chhapra, Kachuara Road, Beside Hotel Grand Inn, Near Bhootnath Metro Station, Patna-800030, Bihar</p>
+        <p>&#9742;  <a href="tel:+919296788041" style="display:inline;">9296788041</a>, <a href="tel:+919296788043" style="display:inline;">9296788043</a></p>
+        <p>&#9993; <a href="mailto:info@patnacollegeofhighereducation.com" style="display:inline;">info@patnacollegeofhighereducation.com</a></p>
+        <p>&#127760; <a href="https://www.patnacollegeofhighereducation.com" target="_blank" rel="noopener" style="display:inline;">www.patnacollegeofhighereducation.com</a></p>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <div class="container">
+        <span>&copy; <span id="year"></span> Patna College of Higher Education (PCHE). All rights reserved.</span>
+        <span>Approved by AICTE (New Delhi) &bull; Affiliated by AKU (Patna)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // ===== MOBILE NAVIGATION & DROPDOWNS =====
+      const menuBtn = document.getElementById('menuToggle');
+      const nav = document.getElementById('mainNav');
+      if (menuBtn && nav) {
+        menuBtn.addEventListener('click', () => {
+          const isOpen = nav.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          menuBtn.innerHTML = isOpen ? '&times;' : '&#9776;';
+        });
+        nav.querySelectorAll('li > a').forEach(link => {
+          link.addEventListener('click', e => {
+            if (window.innerWidth <= 1024) {
+              const dropdown = link.nextElementSibling;
+              if (dropdown && dropdown.classList.contains('dropdown')) {
+                e.preventDefault();
+                dropdown.classList.toggle('show');
+              } else {
+                nav.classList.remove('open');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.innerHTML = '&#9776;';
+              }
+            }
+          });
+        });
+      }
+
+      // ===== HERO SLIDER =====
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const dotsBox = document.getElementById('sliderDots');
+      const hero = document.querySelector('.hero');
+      let currentSlide = 0;
+      let sliderTimer = null;
+
+      if (slides.length && dotsBox) {
+        slides.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.setAttribute('aria-label', 'Go to slide ' + (idx + 1));
+          if (idx === 0) dot.classList.add('active');
+          dot.addEventListener('click', () => showSlide(idx));
+          dotsBox.appendChild(dot);
+        });
+        const dots = Array.from(dotsBox.children);
+
+        function showSlide(index) {
+          slides[currentSlide].classList.remove('active');
+          dots[currentSlide].classList.remove('active');
+          currentSlide = (index + slides.length) % slides.length;
+          slides[currentSlide].classList.add('active');
+          dots[currentSlide].classList.add('active');
+          restartSlider();
+        }
+
+        function restartSlider() {
+          clearInterval(sliderTimer);
+          sliderTimer = setInterval(() => showSlide(currentSlide + 1), 6500);
+        }
+
+        document.getElementById('prevSlide')?.addEventListener('click', () => showSlide(currentSlide - 1));
+        document.getElementById('nextSlide')?.addEventListener('click', () => showSlide(currentSlide + 1));
+
+        if (hero) {
+          hero.addEventListener('mouseenter', () => clearInterval(sliderTimer));
+          hero.addEventListener('mouseleave', restartSlider);
+        }
+
+        restartSlider();
+      }
+
+      // ===== CHAIRMAN PHOTO PREVIEW UPLOADER =====
+      const chairmanPhotoInput = document.getElementById('chairmanPhotoInput');
+      const chairmanPhotoImg = document.getElementById('chairmanPhoto');
+      const chairmanPortraitFallback = document.getElementById('chairmanPortraitFallback');
+
+      if (chairmanPhotoInput && chairmanPhotoImg && chairmanPortraitFallback) {
+        chairmanPhotoInput.addEventListener('change', e => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = ev => {
+            chairmanPhotoImg.src = ev.target.result;
+            chairmanPhotoImg.style.display = 'block';
+            chairmanPortraitFallback.classList.remove('show');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      // ===== PRINCIPAL-CUM-MD PHOTO PREVIEW UPLOADER =====
+      const mdPhotoInput = document.getElementById('mdPhotoInput');
+      const mdPortraitImg = document.getElementById('principalPhoto');
+      const mdPortraitFallback = document.getElementById('mdPortraitFallback');
+
+      if (mdPhotoInput && mdPortraitImg && mdPortraitFallback) {
+        mdPhotoInput.addEventListener('change', e => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = ev => {
+            mdPortraitImg.src = ev.target.result;
+            mdPortraitImg.style.display = 'block';
+            mdPortraitFallback.classList.remove('show');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      // ===== CREDENTIAL TABS (3 TABS) =====
+      const tabBtns = document.querySelectorAll('.cred-tab-btn');
+      const tabPanels = document.querySelectorAll('.cred-panel');
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-tab');
+          tabBtns.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          tabPanels.forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          document.getElementById(targetId)?.classList.add('active');
+        });
+      });
+
+      // ===== INTERACTIVE 12-ITEM DOCUMENTS CHECKLIST =====
+      const docCheckboxes = document.querySelectorAll('#docGrid input[type="checkbox"]');
+      const docCounter = document.getElementById('docCounter');
+      const docProgress = document.getElementById('docProgress');
+
+      function updateDocProgress() {
+        const total = docCheckboxes.length;
+        let checkedCount = 0;
+        docCheckboxes.forEach(cb => {
+          const item = cb.closest('.doc-item');
+          if (cb.checked) {
+            checkedCount++;
+            item?.classList.add('checked');
+          } else {
+            item?.classList.remove('checked');
+          }
+        });
+        if (docCounter) docCounter.textContent = `${checkedCount} of ${total} documents ready`;
+        if (docProgress) docProgress.style.width = `${(checkedCount / total) * 100}%`;
+      }
+      docCheckboxes.forEach(cb => cb.addEventListener('change', updateDocProgress));
+
+      // ===== ADMISSION ENQUIRY FORM (EMAIL & WHATSAPP) =====
+      const form = document.getElementById('enquiryForm');
+      const feedback = document.getElementById('formFeedback');
+
+      function getValidatedEnquiry() {
+        const name = document.getElementById('studentName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim() || 'Not provided';
+        const course = document.getElementById('course').value;
+        const bscc = document.getElementById('bsccInterest').checked ? 'Yes (Bihar Student Credit Card Yojana)' : 'No';
+        const msg = document.getElementById('message').value.trim() || 'None';
+
+        if (!name || !phone || !course) {
+          feedback.textContent = 'Please fill in Student Name, Mobile Number, and Programme Interested In.';
+          feedback.className = 'form-feedback show error';
+          return null;
+        }
+        return { name, phone, email, course, bscc, msg };
+      }
+
+      // Send Admission Enquiry via Email to sanu.sanuonly@gmail.com
+      document.getElementById('sendEmailBtn')?.addEventListener('click', () => {
+        const data = getValidatedEnquiry();
+        if (!data) return;
+        const subject = encodeURIComponent(`Admission Enquiry - ${data.course} (${data.name})`);
+        const body = encodeURIComponent(
+          `Hello Patna College of Higher Education, Patna Admission Desk,\n\n` +
+          `Student Name: ${data.name}\n` +
+          `Mobile Number: ${data.phone}\n` +
+          `Email: ${data.email}\n` +
+          `Programme: ${data.course}\n` +
+          `Bihar Student Credit Card Interest: ${data.bscc}\n` +
+          `Message: ${data.msg}\n`
+        );
+        feedback.textContent = 'Opening your email app to send enquiry to Patna College of Higher Education, Patna (sanu.sanuonly@gmail.com)...';
+        feedback.className = 'form-feedback show success';
+        window.location.href = `mailto:sanu.sanuonly@gmail.com?subject=${subject}&body=${body}`;
+      });
+
+      // Send Admission Enquiry via WhatsApp to 9931845331
+      document.getElementById('sendWhatsappBtn')?.addEventListener('click', () => {
+        const data = getValidatedEnquiry();
+        if (!data) return;
+        const text = encodeURIComponent(
+          `*Patna College of Higher Education, Patna*\n` +
+          `*Admission Enquiry*\n\n` +
+          `Name: ${data.name}\n` +
+          `Mobile: ${data.phone}\n` +
+          `Email: ${data.email}\n` +
+          `Programme: ${data.course}\n` +
+          `BSCC Yojana: ${data.bscc}\n` +
+          `Message: ${data.msg}`
+        );
+        feedback.textContent = 'Opening WhatsApp chat with Patna College of Higher Education, Patna...';
+        feedback.className = 'form-feedback show success';
+        window.open(`https://wa.me/919931845331?text=${text}`, '_blank', 'noopener');
+      });
+
+      // ===== DYNAMIC COPYRIGHT YEAR =====
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
